@@ -1,5 +1,9 @@
-# Usage
+# FAQ
 
-Une fois installé et activé, le plugin Image Inline Size fonctionne automatiquement. Il ajoute des attributs de taille (hauteur et largeur) à toutes les images dans le contenu de votre post, ce qui aide à améliorer le CLS, particulièrement pour les images en lazy-load.
+## Ce plugin est-il compatible avec tous les thèmes ?
 
-Il n'y a pas de paramètres à configurer - le plugin fonctionne en arrière-plan de votre site.
+Ce plugin a été testé avec de nombreux thèmes populaires et devrait fonctionner avec la plupart des thèmes qui suivent les standards de codage WordPress.
+
+## Y a-t-il des paramètres que je dois configurer pour ce plugin ?
+
+Non, ce plugin fonctionne en arrière-plan de votre site sans nécessiter de configuration de votre part.
